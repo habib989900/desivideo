@@ -1,2 +1,12 @@
-# desivideo
-A non-adult video discovery site with embed and HLS-ready frontend
+# DesiVideo
+
+নন-এডাল্ট ভিডিও আবিষ্কার প্ল্যাটফর্মের responsive frontend।
+
+## বৈশিষ্ট্য
+- বাংলা responsive UI
+- ভিডিও সার্চ ও ক্যাটাগরি ফিল্টার
+- Embed এবং HLS player যুক্ত করার জন্য প্রস্তুত কাঠামো
+- কোনো তৃতীয় পক্ষের ব্র্যান্ড, ছবি বা কনটেন্ট কপি করা হয়নি
+
+## ব্যবহার
+`index.html` সরাসরি static hosting-এ চালানো যায়। ভিডিও চালাতে অনুমোদিত embed URL অথবা HLS manifest যুক্ত করুন।
